@@ -1,0 +1,9 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-28 15:01 UTC
+Nmap scan report for FILESRV01 (10.20.0.165)
+Host is up (0.0013s latency).
+
+PORT     STATE    SERVICE
+445/tcp  filtered microsoft-ds
+5985/tcp open     wsman
+
+Nmap done: 1 IP address (1 host up) scanned in 1.24 seconds
